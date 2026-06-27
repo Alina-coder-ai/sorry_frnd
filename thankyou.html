@@ -20,7 +20,7 @@ box-sizing:border-box;
 
 body{
 
-height:100vh;
+min-height:100vh;
 
 display:flex;
 
@@ -32,21 +32,21 @@ background:linear-gradient(135deg,#FFE8F2,#FFF8FB,#F5F9FF);
 
 font-family:'Noto Nastaliq Urdu',serif;
 
-overflow:hidden;
+overflow:auto;
+
+padding:30px 15px;
 
 }
 
 .container{
 
-width:90%;
-
-max-width:900px;
+width:min(90%,900px);
 
 background:rgba(255,255,255,.35);
 
 backdrop-filter:blur(18px);
 
-padding:50px;
+padding:40px 25px;
 
 border-radius:30px;
 
@@ -66,7 +66,7 @@ h1{
 
 color:#ff4d88;
 
-font-size:45px;
+font-size:clamp(2.5rem, 6vw, 3.5rem);
 
 margin-bottom:30px;
 
@@ -74,7 +74,7 @@ margin-bottom:30px;
 
 p{
 
-font-size:26px;
+font-size:clamp(1rem, 2vw, 1.35rem);
 
 line-height:2.3;
 
@@ -84,42 +84,36 @@ margin-bottom:25px;
 
 }
 
+@media (max-width: 600px) {
+.container{
+padding:30px 20px;
+}
+
+p{
+margin-bottom:18px;
+}
+}
+
 .highlight{
-
 color:#ff4d88;
-
 font-weight:bold;
-
 }
 
 .btn{
-
 display:inline-block;
-
 margin-top:30px;
-
 padding:18px 45px;
-
 background:#ff4d88;
-
 color:white;
-
 text-decoration:none;
-
 border-radius:50px;
-
 font-size:22px;
-
 transition:.4s;
-
 }
 
 .btn:hover{
-
 transform:scale(1.08);
-
 background:#ff2f73;
-
 }
 
 .heart{
